@@ -11,8 +11,8 @@ const JornalLogo = ({ navigation }) => {
 
 const styles = StyleSheet.create({
     titleJornal: {
-        fontSize: 30,
-        top: 3,
+        fontSize: 27,
+        top: 1.5,
         fontWeight: '900',
         color: 'white',
         fontFamily: 'Lalezar-Regular',

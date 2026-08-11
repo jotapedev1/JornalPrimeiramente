@@ -17,9 +17,7 @@ import EditionMediaScreen from "../features/Midias/screens/EditionMediaScreen";
 import AccountDeactivationScreen from "../features/Config/YourAccountConfig/AccountDeactivationScreen";
 import AccountInfoScreen from "../features/Config/YourAccountConfig/AccountInfoScreen";
 import ChangePassScreen from "../features/Config/YourAccountConfig/ChangePassScreen";
-import AccessibilityScreen from "../features/Config/AccessibilityScreen";
 import YourAccountScreen from "../features/Config/YourAccountScreen";
-import AccessibilityConfigScreen from "../features/Config/AccessibilityConfig/AccessibilityConfigScreen";
 import AboutScreen from "../features/Config/OtherResourcesConfig/AboutScreen";
 import CookiesPolicyScreen from "../features/Config/OtherResourcesConfig/CookiesPolicyScreen";
 import HelpScreen from "../features/Config/OtherResourcesConfig/HelpScreen";
@@ -117,8 +115,6 @@ export default function AppNavigator() {
                 {/*CONFIGURATION SCREENS*/}
                 <Stack.Screen name="Configuration" component={ConfigurationScreen}
                               options={{headerShown: true}}/>
-                <Stack.Screen name={"Accessibility"} component={AccessibilityScreen}
-                              options={{headerShown: true}}/>
 
                 <Stack.Screen name={"OtherResources"} component={OtherResourcesScreen}
                               options={{headerShown: true}}/>
@@ -133,11 +129,6 @@ export default function AppNavigator() {
                 <Stack.Screen name={"ChangePass"} component={ChangePassScreen}
                               options={{headerShown: true}}/>
 
-                {/*ACCESSIBILITY SCREENS*/}
-                <Stack.Screen name={"AccessibilityConfig"} component={AccessibilityConfigScreen}
-                              options={{headerShown: true}}/>
-                {/*<Stack.Screen name={"Frame"} component={FrameScreen}*/}
-                {/*              options={{headerShown: true}}/>*/}
 
                 {/*OTHER RESOURCES SCREENS*/}
                 <Stack.Screen name={"About"} component={AboutScreen}

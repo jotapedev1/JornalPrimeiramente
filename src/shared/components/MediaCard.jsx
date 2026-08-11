@@ -64,7 +64,7 @@ const MediaCard = ({ article, onToggleSaved }) => {
                         }}
                     />
 
-                    <View style={styles.content}>
+                    <View style={styles.content} accessible={true} accessibilityLabel={article.mediaTitle+ article.mediaAuthor+article.mediaDescription || "Nome e autor desconhecido"}>
                         <Text style={styles.author}>
                             Por: {article.mediaAuthor || "Autor desconhecido"}
                         </Text>
@@ -77,7 +77,7 @@ const MediaCard = ({ article, onToggleSaved }) => {
                             {article.mediaDescription || ""}
                         </Text>
 
-                        <View style={styles.bookmarkContainer}>
+                        <View style={styles.bookmarkContainer} accessible={true} accessibilityLabel="Botão de salvar, canto inferior direito">>
                             <BookmarkButton
                                 mediaId={article.mediaId}
                                 height={25}

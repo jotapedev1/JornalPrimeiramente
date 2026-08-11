@@ -14,6 +14,7 @@ import BottomBar from "../../../shared/components/BottomBar";
 import EditionCard from "../components/EditionCard";
 
 import { useMedia } from "../../../context/MediaContext";
+import Ionicons from "@react-native-vector-icons/ionicons";
 
 const BrowseScreen = ({ navigation }) => {
 
@@ -96,9 +97,7 @@ const BrowseScreen = ({ navigation }) => {
                 ListEmptyComponent={
                     <View style={styles.emptyContainer}>
 
-                        <Text style={styles.emptyIcon}>
-                            📰
-                        </Text>
+                        <Ionicons name="backspace" color="#000" size={30} style={styles.emptyIcon}/>
 
                         <Text style={styles.emptyText}>
                             Nenhuma edição encontrada
