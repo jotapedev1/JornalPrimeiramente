@@ -9,6 +9,7 @@ import {
     TouchableOpacity,
     Modal,
     Alert,
+    StyleSheet
 } from 'react-native';
 import Pdf from 'react-native-pdf';
 import JornalLogo from "../../../shared/components/JornalLogo";

@@ -5,7 +5,7 @@ import {
     Text,
     Image,
     StyleSheet,
-    TouchableOpacity, LogBox,
+    TouchableOpacity,
 } from "react-native";
 import { useNavigation } from "@react-navigation/native";
 import BookmarkButton from "../../features/Perfil/components/BookmarkButton";
